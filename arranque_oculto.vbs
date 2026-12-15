@@ -1,0 +1,1 @@
+CreateObject("Wscript.Shell").Run "cmd /c ""cd /d C:\Users\uiisic.jhuerta\Desktop\Sistema_Forense_Local && start pythonw ventana_base.py""", 0, False
